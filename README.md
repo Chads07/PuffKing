@@ -1,155 +1,116 @@
-<main>	
-5
-0.1 kB0 %	0.3 kB0 %	
-ScriptRunner×2	
-3
-0.3 kB0 %	0.3 kB0 %	
-<a>	
-6
-0.2 kB0 %	0.3 kB0 %	
-<header>	
-6
-0.1 kB0 %	0.3 kB0 %	
-PerformanceLongTaskTiming	
-7
-0.1 kB0 %	0.3 kB0 %	
-StyleSheetCollection×2	
-4
-0.3 kB0 %	0.3 kB0 %	
-InspectorOverlayHost×4	
-2
-0.2 kB0 %	0.2 kB0 %	
-<style>	
-6
-0.2 kB0 %	0.2 kB0 %	
-HTMLSpanElement×3	
-5
-0.1 kB0 %	0.2 kB0 %	
-TaskSignal	
-5
-0.2 kB0 %	0.2 kB0 %	
-<title>	
-3
-0.1 kB0 %	0.2 kB0 %	
-HTMLHeadingElement×3	
-5
-0.2 kB0 %	0.2 kB0 %	
-HTMLTitleElement×3	
-4
-0.2 kB0 %	0.2 kB0 %	
-NavigationHistoryEntry	
-5
-0.2 kB0 %	0.2 kB0 %	
-<h1>	
-6
-0.1 kB0 %	0.2 kB0 %	
-<h2>	
-6
-0.1 kB0 %	0.2 kB0 %	
-HTMLHeadElement×3	
-5
-0.1 kB0 %	0.2 kB0 %	
-ServiceWorkerContainer	
-4
-0.2 kB0 %	0.2 kB0 %	
-RegExp	
-−
-0.1 kB0 %	0.2 kB0 %	
-global×3	
-2
-0.0 kB0 %	0.2 kB0 %	
-Date×3	
-4
-0.2 kB0 %	0.2 kB0 %	
-PerformanceServerTiming×3	
-9
-0.1 kB0 %	0.1 kB0 %	
-ScriptedIdleTaskController	
-4
-0.1 kB0 %	0.1 kB0 %	
-TaskAttributionTiming	
-9
-0.1 kB0 %	0.1 kB0 %	
-Ce×8	
-4
-0.1 kB0 %	0.1 kB0 %	
-Ce×8	
-4
-0.1 kB0 %	0.1 kB0 %	
-Ce×8	
-4
-0.1 kB0 %	0.1 kB0 %	
-DataTransfer	
-7
-0.1 kB0 %	0.1 kB0 %	
-{once, capture}×6	
-6
-0.1 kB0 %	0.1 kB0 %	
-<footer>	
-6
-0.1 kB0 %	0.1 kB0 %	
-FragmentDirective×2	
-3
-0.1 kB0 %	0.1 kB0 %	
-HTMLCollection	
-6
-0.1 kB0 %	0.1 kB0 %	
-DocumentType	
-3
-0.1 kB0 %	0.1 kB0 %	
-{reportAllChanges}×6	
-10
-0.1 kB0 %	0.1 kB0 %	
-Range	
-3
-0.1 kB0 %	0.1 kB0 %	
-Screen	
-3
-0.1 kB0 %	0.1 kB0 %	
-IntersectionObserverDelegate×2	
-6
-0.1 kB0 %	0.1 kB0 %	
-NavigationActivation×2	
-4
-0.1 kB0 %	0.1 kB0 %	
-VisualViewport×2	
-3
-0.1 kB0 %	0.1 kB0 %	
-EventCounts	
-6
-0.1 kB0 %	0.1 kB0 %	
-MediaList×2	
-6
-0.1 kB0 %	0.1 kB0 %	
-Viewport×2	
-3
-0.1 kB0 %	0.1 kB0 %	
-{gridLayerCounter}×4	
-5
-0.1 kB0 %	0.1 kB0 %	
-Detached CSSStyleDeclaration	
-9
-0.1 kB0 %	0.1 kB0 %	
-Detached DOMTokenList	
-9
-0.1 kB0 %	0.1 kB0 %	
-PerformanceTiming	
-6
-0.0 kB0 %	0.0 kB0 %	
-FileList	
-8
-0.0 kB0 %	0.0 kB0 %	
-Pending activities	
-−
-0.0 kB0 %	0.0 kB0 %	
-InputDeviceCapabilities	
-4
-0.0 kB0 %	0.0 kB0 %	
-SingleModuleClient	
-4
-0.0 kB0 %	0.0 kB0 %	
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>puff_nuber-1°</title>
+  <meta name="description" content="Sigarette elettroniche che spaccano! Scopri le offerte e segui il nostro Instagram @ertoro_infuocato.">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #1a0000;
+      color: white;
+      text-align: center;
+    }
+    header {
+      background: linear-gradient(90deg, #ff3300, #cc0000);
+      padding: 50px 20px;
+    }
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      text-shadow: 2px 2px 5px black;
+    }
+    header p {
+      font-size: 1.3em;
+      margin-top: 10px;
+    }
+    .insta-button {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 15px 30px;
+      font-size: 1.2em;
+      color: white;
+      background: #ff3300;
+      border: none;
+      border-radius: 10px;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(255, 51, 0, 0.6);
+      transition: background 0.3s;
+      cursor: pointer;
+    }
+    .insta-button:hover {
+      background: #e62e00;
+    }
+    .qr-code {
+      margin: 40px auto;
+      max-width: 300px;
+    }
+    .prezzi {
+      padding: 40px 20px;
+      background: #330000;
+    }
+    .prezzi h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #ff4d4d;
+    }
+    .prezzo-item {
+      font-size: 1.2em;
+      margin: 15px 0;
+    }
+    .offerta {
+      margin-top: 30px;
+      font-weight: bold;
+      color: #ffcc00;
+      background: #660000;
+      padding: 15px;
+      border-radius: 10px;
+      display: inline-block;
+      transition: box-shadow 0.3s;
+    }
+    .offerta:hover {
+      box-shadow: 0 0 10px #ffcc00;
+    }
+    footer {
+      margin-top: 50px;
+      font-size: 0.9em;
+      color: #999;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
 
+  <header>
+    <h1>puff_nuber-1°</h1>
+    <p>🔥 Sigarette elettroniche che spaccano 🔥<br>
+    Segui il nostro profilo Instagram per scoprire tutte le novità!</p>
+    <a class="insta-button" href="https://www.instagram.com/ertoro_infuocato" target="_blank">
+      Visita Instagram
+    </a>
+  </header>
 
+  <main>
+    <section class="prezzi">
+      <h2>💸 Listino Prezzi 💸</h2>
+      <div class="prezzo-item">• Puff 80k → <strong>16€</strong></div>
+      <div class="prezzo-item">• Puff 100k → <strong>20€</strong></div>
+      <div class="offerta">
+        🎁 Offerta Limitata:<br>
+        Prendi 2 Puff 100k e risparmi 8€!<br>
+        👉 Paghi solo <strong>32€</strong> invece di 40€
+      </div>
+    </section>
+
+    <section>
+      <div class="qr-code">
+        <img src="https://i.imgur.com/3MDXBl0.png" alt="QR Code per il profilo Instagram @ertoro_infuocato" style="width:100%;">
+        <p>@ertoro_infuocato</p>
+      </div>
+    </section>
+  </main>
 
   <footer>
     &copy; 2025 puff_nuber-1° — Tutti i diritti riservati.
